@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/HP/Desktop/candlelight%20contact%20us%20page/src/app/layout.jsx"],"sourcesContent":["import './globals.css';\r\nexport const metadata = {\r\n  title: 'Candlelight for Empowerment Kenya',\r\n  description: 'Empowering communities across Kenya through education, health, and compassion.',\r\n};\r\nexport default function RootLayout({ children }) {\r\n  return (\r\n    <html lang=\"en\">\r\n      <head>\r\n        <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />\r\n        <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossOrigin=\"anonymous\" />\r\n        <link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\" />\r\n      </head>\r\n      <body>{children}</body>\r\n    </html>\r\n  );\r\n}"],"names":["metadata","title","description","RootLayout","children","lang","rel","href","crossOrigin"],"mappings":";;;;;;;;;AACO,MAAMA,WAAW;IACtBC,OAAO;IACPC,aAAa;AACf;AACe,SAASC,WAAW,EAAEC,QAAQ,EAAE;IAC7C,qBACE,qOAAC;QAAKC,MAAK;;0BACT,qOAAC;;kCACC,oOAAC;wBAAKC,KAAI;wBAAaC,MAAK;;kCAC5B,oOAAC;wBAAKD,KAAI;wBAAaC,MAAK;wBAA4BC,aAAY;;kCACpE,oOAAC;wBAAKD,MAAK;wBAA+HD,KAAI;;;;0BAEhJ,oOAAC;0BAAMF;;;;AAGb"}}]
+}

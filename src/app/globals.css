@@ -1,0 +1,22 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  font-size: 15px; line-height: 1.7;
+  color: #374151; background: #F9FAF7;
+}
+:root {
+  --forest: #1B4332;       --med-green: #2D6A4F;
+  --light-green: #52B788;  --pale-green: #D8F3DC;
+  --terracotta: #8B2500;   --terracotta-h: #A33000;
+  --off-white: #F9FAF7;    --lt-grey: #F2F4F0;
+  --mid-grey: #6B7280;     --dark-grey: #374151;
+  --near-black: #111827;   --white: #FFFFFF;
+  --border: #D1D5DB;       --max-w: 1200px;
+  --px: clamp(24px, 6vw, 80px);
+  --py: clamp(64px, 8vw, 112px);
+}
+.eyebrow { display: inline-block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; color: var(--light-green); margin-bottom: 14px; }
+.section-title { font-family: 'DM Sans', sans-serif; font-size: clamp(32px, 4vw, 42px); font-weight: 700; line-height: 1.18; color: var(--near-black); margin-bottom: 16px; letter-spacing: -.3px; }
+.section-lead { font-size: 16px; color: var(--mid-grey); line-height: 1.7; margin-bottom: 40px; }
+.section-wrap { max-width: var(--max-w); margin: 0 auto; padding: var(--py) var(--px); }

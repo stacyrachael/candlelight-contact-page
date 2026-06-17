@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "created": "2026-06-15T09:27:06.840Z",
+    "version": "1.0.0"
+  },
+  "contacts": [
+    {
+      "id": "CK-1781515626927",
+      "name": "staycie achieng",
+      "email": "stacyrachael15@gmail.com",
+      "message": "Learn more about our projects and impact",
+      "status": "new",
+      "createdAt": "2026-06-15T09:27:06.927Z",
+      "updatedAt": "2026-06-15T09:27:06.927Z"
+    },
+    {
+      "id": "CK-1781516844216",
+      "name": "stacy achieng",
+      "email": "rachaelstacy00@gmail.com",
+      "message": "Sponsor a child or donate essential resour",
+      "status": "new",
+      "createdAt": "2026-06-15T09:47:24.216Z",
+      "updatedAt": "2026-06-15T09:47:24.216Z"
+    },
+    {
+      "id": "CK-1781523968714",
+      "name": "staycie achieng",
+      "email": "stacyrachael15@gmail.com",
+      "message": "want to help",
+      "status": "new",
+      "createdAt": "2026-06-15T11:46:08.714Z",
+      "updatedAt": "2026-06-15T11:46:08.715Z"
+    },
+    {
+      "id": "CK-1781597519887",
+      "name": "staycie achieng",
+      "email": "stacyrachael15@gmail.com",
+      "message": "volunteer with our  community services",
+      "status": "new",
+      "createdAt": "2026-06-16T08:11:59.887Z",
+      "updatedAt": "2026-06-16T08:11:59.887Z"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+/* [project]/src/components/ui/ContactForm.module.css [app-client] (css) */
+.ContactForm-module__HCn48a__form {
+  flex-direction: column;
+  display: flex;
+}
+
+.ContactForm-module__HCn48a__row {
+  margin-bottom: 22px;
+}
+
+.ContactForm-module__HCn48a__row label {
+  color: var(--dark-grey);
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+}
+
+.ContactForm-module__HCn48a__charCount {
+  color: var(--mid-grey);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.ContactForm-module__HCn48a__row input, .ContactForm-module__HCn48a__row textarea {
+  border: 1px solid var(--border);
+  width: 100%;
+  color: var(--near-black);
+  background: var(--white);
+  border-radius: 10px;
+  outline: none;
+  padding: 12px 16px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.ContactForm-module__HCn48a__row input::placeholder, .ContactForm-module__HCn48a__row textarea::placeholder {
+  color: #b0b7c3;
+}
+
+.ContactForm-module__HCn48a__row input:focus, .ContactForm-module__HCn48a__row textarea:focus {
+  border-color: var(--med-green);
+  box-shadow: 0 0 0 3px #52b7882e;
+}
+
+.ContactForm-module__HCn48a__row textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.ContactForm-module__HCn48a__inputError {
+  border-color: #dc2626 !important;
+}
+
+.ContactForm-module__HCn48a__inputError:focus {
+  box-shadow: 0 0 0 3px #dc262626 !important;
+}
+
+.ContactForm-module__HCn48a__inputOk {
+  border-color: var(--light-green);
+}
+
+.ContactForm-module__HCn48a__fieldError {
+  color: #dc2626;
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+.ContactForm-module__HCn48a__submitBtn {
+  background: var(--terracotta);
+  width: 100%;
+  color: var(--white);
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 15px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background .2s, transform .15s;
+  display: flex;
+}
+
+.ContactForm-module__HCn48a__submitBtn:hover:not(:disabled) {
+  background: var(--terracotta-h);
+  transform: translateY(-2px);
+}
+
+.ContactForm-module__HCn48a__submitBtn:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+.ContactForm-module__HCn48a__spinner {
+  border: 2px solid #ffffff4d;
+  border-top-color: #fff;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: .7s linear infinite ContactForm-module__HCn48a__spin;
+}
+
+@keyframes ContactForm-module__HCn48a__spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ContactForm-module__HCn48a__privacy {
+  color: var(--mid-grey);
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  font-size: 12px;
+  display: flex;
+}
+
+.ContactForm-module__HCn48a__privacy svg {
+  flex-shrink: 0;
+  width: 13px;
+  height: 13px;
+}
+
+.ContactForm-module__HCn48a__toast {
+  border-radius: 10px;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 14px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+}
+
+.ContactForm-module__HCn48a__toast svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+}
+
+.ContactForm-module__HCn48a__toastSuccess {
+  color: #1b4332;
+  background: #d8f3dc;
+  border: 1px solid #52b788;
+}
+
+.ContactForm-module__HCn48a__toastError {
+  color: #7f1d1d;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+}
+
+/*# sourceMappingURL=src_components_ui_ContactForm_module_css_1igg3k2._.single.css.map*/

@@ -1,0 +1,10 @@
+.navbar { position: sticky; top: 0; z-index: 200; background: var(--white); height: 68px; display: flex; align-items: center; padding: 0 var(--px); justify-content: space-between; box-shadow: 0 1px 0 rgba(0,0,0,0.07); transition: box-shadow .3s; }
+.scrolled { box-shadow: 0 2px 16px rgba(0,0,0,0.10); }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 17px; color: var(--forest); letter-spacing: -.2px; }
+.links { display: flex; align-items: center; gap: 28px; list-style: none; }
+.link { text-decoration: none; font-size: 14px; font-weight: 500; color: var(--dark-grey); transition: color .2s; }
+.link:hover { color: var(--forest); }
+.active { color: var(--forest); font-weight: 600; text-decoration: underline; text-decoration-color: var(--light-green); text-underline-offset: 5px; text-decoration-thickness: 2px; }
+.donate { background: var(--terracotta); color: var(--white); font-size: 14px; font-weight: 700; padding: 10px 24px; border-radius: 8px; text-decoration: none; transition: background .2s, transform .15s; white-space: nowrap; }
+.donate:hover { background: var(--terracotta-h); transform: translateY(-1px); }
+@media (max-width: 768px) { .navbar { padding: 0 24px; } .links { display: none; } }

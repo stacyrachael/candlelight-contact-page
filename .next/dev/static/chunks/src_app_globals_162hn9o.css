@@ -1,0 +1,72 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+*, :before, :after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #374151;
+  background: #f9faf7;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+:root {
+  --forest: #1b4332;
+  --med-green: #2d6a4f;
+  --light-green: #52b788;
+  --pale-green: #d8f3dc;
+  --terracotta: #8b2500;
+  --terracotta-h: #a33000;
+  --off-white: #f9faf7;
+  --lt-grey: #f2f4f0;
+  --mid-grey: #6b7280;
+  --dark-grey: #374151;
+  --near-black: #111827;
+  --white: #fff;
+  --border: #d1d5db;
+  --max-w: 1200px;
+  --px: clamp(24px, 6vw, 80px);
+  --py: clamp(64px, 8vw, 112px);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--light-green);
+  margin-bottom: 14px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.section-title {
+  color: var(--near-black);
+  letter-spacing: -.3px;
+  margin-bottom: 16px;
+  font-family: DM Sans, sans-serif;
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.section-lead {
+  color: var(--mid-grey);
+  margin-bottom: 40px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.section-wrap {
+  max-width: var(--max-w);
+  padding: var(--py) var(--px);
+  margin: 0 auto;
+}
+
+/*# sourceMappingURL=src_app_globals_162hn9o.css.map*/

@@ -1,0 +1,23 @@
+.form { display: flex; flex-direction: column; }
+.row { margin-bottom: 22px; }
+.row label { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; color: var(--dark-grey); margin-bottom: 8px; }
+.charCount { font-size: 11px; font-weight: 400; color: var(--mid-grey); }
+.row input, .row textarea { width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; font-family: inherit; color: var(--near-black); background: var(--white); outline: none; transition: border-color .2s, box-shadow .2s; line-height: 1.5; }
+.row input::placeholder, .row textarea::placeholder { color: #B0B7C3; }
+.row input:focus, .row textarea:focus { border-color: var(--med-green); box-shadow: 0 0 0 3px rgba(82,183,136,0.18); }
+.row textarea { resize: vertical; min-height: 140px; }
+.inputError { border-color: #DC2626 !important; }
+.inputError:focus { box-shadow: 0 0 0 3px rgba(220,38,38,0.15) !important; }
+.inputOk { border-color: var(--light-green); }
+.fieldError { font-size: 12px; color: #DC2626; margin-top: 5px; }
+.submitBtn { width: 100%; padding: 15px; background: var(--terracotta); color: var(--white); font-size: 15px; font-weight: 700; border: none; border-radius: 10px; cursor: pointer; font-family: inherit; transition: background .2s, transform .15s; margin-top: 6px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.submitBtn:hover:not(:disabled) { background: var(--terracotta-h); transform: translateY(-2px); }
+.submitBtn:disabled { opacity: .65; cursor: not-allowed; }
+.spinner { width: 16px; height: 16px; border: 2px solid rgba(255,255,255,0.3); border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.privacy { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 14px; font-size: 12px; color: var(--mid-grey); }
+.privacy svg { width: 13px; height: 13px; flex-shrink: 0; }
+.toast { margin-top: 16px; padding: 14px 18px; border-radius: 10px; font-size: 14px; font-weight: 500; display: flex; align-items: flex-start; gap: 10px; }
+.toast svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 1px; }
+.toastSuccess { background: #D8F3DC; color: #1B4332; border: 1px solid #52B788; }
+.toastError { background: #FEE2E2; color: #7F1D1D; border: 1px solid #FCA5A5; }
